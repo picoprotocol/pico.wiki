@@ -1,0 +1,1 @@
+I have developed an excel worksheet that helps provide analysis for the variables associated with Exchanging the PICO Tokens with the ICO Pre or Retail Tokens. I will be posting more on this soon.
