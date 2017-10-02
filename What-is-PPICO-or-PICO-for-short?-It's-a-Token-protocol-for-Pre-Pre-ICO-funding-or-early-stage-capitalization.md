@@ -26,3 +26,12 @@ ii.	Pre-ICO
 iii.	ICO
 f.	Redemption rules
 
+The PICO Tokens are issued within the proper legal structure to enable a small company to comply with various US SEc requirements and exemptions while raising startup capital through a PICO Token offering. The process requires additional structure as follows:
+
+1. Company Structure for Token (Limited Liability, C or S Corporation)
+2. Proper Disclosures, PPM's etc. (Legal)
+3. PICO White Paper Presentation that outlines the objectives and Exchange Structure.
+4. Method to sell and exchange the PICO Tokens (This is what I am working on as the PICO Protocol.
+
+I am currently working with two early stage companies to implement the PICO process. I started implementation on the first company early in August and the second company in Late September 2017. I will be continually adding to this project as I move through the steps of implementation. 
+
